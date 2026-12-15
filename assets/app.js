@@ -20,9 +20,9 @@
         '냄새가 계속 올라오면 U자 트랩에 물이 말랐거나 트랩이 없는 구조예요. 실리콘 역류 방지 트랩을 끼우면 냄새와 벌레가 같이 막힙니다.'
       ],
       sols: [
-        { label: '배수구 거름망', q: '스테인리스 배수구 거름망' },
-        { label: '역류 방지 트랩', q: '실리콘 배수구 역류방지 트랩' },
-        { label: '배수구 클리너', q: '배수구 클리너' }
+        { label: '배수구 거름망', q: '스테인리스 배수구 거름망', href: 'https://link.coupang.com/a/jvtJ4mYunA' },
+        { label: '역류 방지 트랩', q: '실리콘 배수구 역류방지 트랩', href: 'https://link.coupang.com/a/jvtO5cSY6m' },
+        { label: '배수구 클리너', q: '배수구 클리너', href: 'https://link.coupang.com/a/jvtQrjRIn6' }
       ]
     },
     {
@@ -35,9 +35,9 @@
         '이미 생긴 곰팡이는 락스를 물과 1대1로 희석해 10분 두었다가 닦아내세요. 문지르면 포자가 퍼지니 적셔서 두고 닦는 게 포인트. 실리콘 곰팡이는 락스 젤이 낫습니다.'
       ],
       sols: [
-        { label: '원룸 제습기', q: '원룸 제습기 4L' },
-        { label: '실리콘 곰팡이 제거제', q: '실리콘 곰팡이 제거 젤' },
-        { label: '결로 방지 필름', q: '창문 결로 방지 단열 필름' }
+        { label: '원룸 제습기', q: '원룸 제습기 4L', href: 'https://link.coupang.com/a/jvtR6EFBFQ' },
+        { label: '실리콘 곰팡이 제거제', q: '실리콘 곰팡이 제거 젤', href: 'https://link.coupang.com/a/jvtToBSjgy' },
+        { label: '결로 방지 필름', q: '창문 결로 방지 단열 필름', href: 'https://link.coupang.com/a/jvtVpNfBh6' }
       ]
     },
     {
@@ -50,9 +50,9 @@
         '바퀴벌레는 분무형보다 먹이형 독먹이가 개체 수를 줄이는 데 낫습니다. 세탁기 뒤·싱크대 모서리·신발장 안쪽에 점 찍듯 두세요.'
       ],
       sols: [
-        { label: '도어 틈새막이', q: '현관문 도어 틈새막이' },
-        { label: '바퀴벌레 독먹이', q: '바퀴벌레 독먹이 겔' },
-        { label: '배관 틈새 커버', q: '싱크대 배관 틈새 커버' }
+        { label: '도어 틈새막이', q: '현관문 도어 틈새막이', href: 'https://link.coupang.com/a/jvtWGZqB7A' },
+        { label: '초파리·날벌레 트랩', q: '초파리 트랩', href: 'https://link.coupang.com/a/jvt3eIpRuu' },
+        { label: '배관 틈새 커버', q: '싱크대 배관 틈새 커버', href: 'https://link.coupang.com/a/jvt4DskTxk' }
       ]
     },
     {
@@ -65,8 +65,8 @@
         '아이스팩·스티로폼·우유팩은 일반 재활용이 아니라 마트 수거함이나 주민센터로 가야 해요. 이 세 가지만 따로 모아두면 헛걸음이 확 줄어요.'
       ],
       sols: [
-        { label: '접이식 분리수거함', q: '접이식 분리수거함 3단' },
-        { label: '안전 상자 커터', q: '택배 상자 안전 커터' }
+        { label: '접이식 분리수거함', q: '접이식 분리수거함 3단', href: 'https://link.coupang.com/a/jvt5QXDuHk' },
+        { label: '안전 상자 커터', q: '택배 상자 안전 커터', href: 'https://link.coupang.com/a/jvt6Q5H35o' }
       ]
     },
     {
@@ -79,9 +79,9 @@
         '남은 자투리는 계란찜·볶음밥·된장국이면 거의 다 소진돼요. 간장, 참기름, 깨 세 개만 있으면 반찬이 됩니다.'
       ],
       sols: [
-        { label: '밀폐용기 세트', q: '냉장고 밀폐용기 세트' },
-        { label: '정리 트레이', q: '냉장고 정리 트레이' },
-        { label: '지퍼백', q: '친환경 지퍼백' }
+        { label: '밀폐용기 세트', q: '냉장고 밀폐용기 세트', href: 'https://link.coupang.com/a/jvt7UbO59g' },
+        { label: '정리 트레이', q: '냉장고 정리 트레이', href: 'https://link.coupang.com/a/jvt875TQTQ' },
+        { label: '지퍼백', q: '친환경 지퍼백', href: 'https://link.coupang.com/a/jvuahf1FtI' }
       ]
     },
     {
@@ -94,9 +94,9 @@
         '꿉꿉한 냄새는 세균이 남아서예요. 헹굼을 한 번 추가하고 식초 반 컵이면 대부분 잡힙니다. 실내 건조할 땐 제습기를 같이 켜야 냄새가 안 배어요.'
       ],
       sols: [
-        { label: '미니 건조기', q: '원룸 미니 건조기' },
-        { label: '접이식 건조대', q: '접이식 빨래 건조대 대형' },
-        { label: '제습기', q: '원룸 제습기' }
+        { label: '미니 건조기', q: '원룸 미니 건조기', href: 'https://link.coupang.com/a/jvubvIVmoK' },
+        { label: '접이식 건조대', q: '접이식 빨래 건조대 대형', href: 'https://link.coupang.com/a/jvucEFv9y0' },
+        { label: '제습기', q: '원룸 제습기', href: 'https://link.coupang.com/a/jvtR6EFBFQ' }
       ]
     },
     {
@@ -109,9 +109,9 @@
         '바닥 면적을 안 먹는 세로 공간이 답이에요. 책상 위 2단 선반, 냉장고 옆 틈새 수납장으로 위로 쌓으세요.'
       ],
       sols: [
-        { label: '침대 밑 수납박스', q: '침대 밑 서랍형 수납박스' },
-        { label: '문걸이 후크', q: '문걸이 후크 수납' },
-        { label: '틈새 수납장', q: '슬림 틈새 수납장' }
+        { label: '침대 밑 수납박스', q: '침대 밑 서랍형 수납박스', href: 'https://link.coupang.com/a/jvudFGdGlo' },
+        { label: '문걸이 후크', q: '문걸이 후크 수납', href: 'https://link.coupang.com/a/jvueVKN296' },
+        { label: '틈새 수납장', q: '슬림 틈새 수납장', href: 'https://link.coupang.com/a/jvuf1ztlfg' }
       ]
     },
     {
@@ -124,9 +124,9 @@
         '밤 10시 넘어 계속되면 관리사무소에 시간과 소리 종류를 적어 전달하세요. 감정 없이 기록이 쌓여야 층간소음 이웃사이센터(1661-2642) 상담도 진행됩니다.'
       ],
       sols: [
-        { label: '실리콘 귀마개', q: '실리콘 귀마개 수면' },
-        { label: '콘센트 방음패드', q: '콘센트 방음패드' },
-        { label: '백색소음기', q: '백색소음기 수면' }
+        { label: '실리콘 귀마개', q: '실리콘 귀마개 수면', href: 'https://link.coupang.com/a/jvuhaMKSnQ' },
+        { label: '콘센트 개스킷', q: '콘센트 방음패드', href: 'https://link.coupang.com/a/jvuixtd8ua' },
+        { label: '백색소음기', q: '백색소음기 수면', href: 'https://link.coupang.com/a/jvujtwZ6Vo' }
       ]
     },
     {
@@ -139,9 +139,9 @@
         '세탁 후 문을 2시간 열어두는 것만으로 곰팡이와 냄새 대부분이 예방됩니다. 급하면 문만 살짝 걸쳐두세요.'
       ],
       sols: [
-        { label: '과탄산소다', q: '과탄산소다 세탁' },
-        { label: '세탁조 클리너', q: '세탁조 클리너' },
-        { label: '패킹 청소 브러시', q: '세탁기 고무패킹 청소 브러시' }
+        { label: '과탄산소다', q: '과탄산소다 세탁', href: 'https://link.coupang.com/a/jvukBeXcYe' },
+        { label: '세탁조 클리너', q: '세탁조 클리너', href: 'https://link.coupang.com/a/jvulBzJyhw' },
+        { label: '패킹 청소 브러시', q: '세탁기 고무패킹 청소 브러시', href: 'https://link.coupang.com/a/jvumOHDlpk' }
       ]
     },
     {
@@ -154,11 +154,14 @@
         '월세는 계좌이체로만 보내고 메모에 월세와 해당 월을 남기세요. 그 내역이 연말 월세 세액공제(연 1,000만원 한도) 증빙이 됩니다.'
       ],
       sols: [
-        { label: '대기전력 차단 멀티탭', q: '대기전력 차단 멀티탭' },
-        { label: '온수매트', q: '온수매트 싱글' }
+        { label: '대기전력 차단 멀티탭', q: '대기전력 차단 멀티탭', href: 'https://link.coupang.com/a/jvunXEcNsy' },
+        { label: '온수매트', q: '온수매트 싱글', href: 'https://link.coupang.com/a/iPk39TXmfY' }
       ]
     }
   ];
+
+  /* ── 쿠팡 파트너스 제휴 링크 (2026-12-16 발급) ── */
+  var SOL_NOTE = '이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';
 
   /* ── 저장소 ───────────────────────────── */
   function readJSON(key, fallback) {
@@ -290,15 +293,16 @@
       return '<div class="panel" hidden>' +
         '<p class="panel-h">해결법</p>' +
         '<p class="empty-tip">아직 정리된 해결법이 없어요. 같은 불편을 겪은 사람이 더 모이면 여기에 정리해 둘게요.</p>' +
-        '<div class="sol-list"><a class="sol" href="' + shopURL(item.title) + '" target="_blank" rel="noopener nofollow">' +
+        '<div class="sol-list"><a class="sol" href="' + shopURL(item.title) + '" target="_blank" rel="noopener noreferrer nofollow">' +
         '관련 해결템 검색<span class="arw" aria-hidden="true">↗</span></a></div>' +
-        '<p class="sol-note">링크는 네이버 쇼핑 검색으로 열립니다.</p>' +
+        '<p class="sol-note">아직 해결템이 없어 관련 상품 검색으로 엽니다.</p>' +
         '<button type="button" class="del" data-del="' + esc(item.id) + '">이 제보 지우기</button>' +
         '</div>';
     }
     var tips = item.tips.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
     var sols = item.sols.map(function (s) {
-      return '<a class="sol" href="' + shopURL(s.q) + '" target="_blank" rel="noopener nofollow">' +
+      var url = s.href || shopURL(s.q);
+      return '<a class="sol" href="' + url + '" target="_blank" rel="noopener noreferrer nofollow">' +
         esc(s.label) + '<span class="arw" aria-hidden="true">↗</span></a>';
     }).join('');
     return '<div class="panel" hidden>' +
@@ -306,7 +310,7 @@
       '<ol class="tips">' + tips + '</ol>' +
       '<p class="panel-h">이럴 때 사는 것</p>' +
       '<div class="sol-list">' + sols + '</div>' +
-      '<p class="sol-note">링크는 네이버 쇼핑 검색으로 열립니다. 특정 판매처 광고·제휴 링크가 아닙니다.</p>' +
+      '<p class="sol-note">' + SOL_NOTE + '</p>' +
       '</div>';
   }
 
@@ -558,7 +562,7 @@
   if ($form) {
     $form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var title = ($input.value || '').replace(/\s+/g, ' ').trim();
+      var title = ($input.value || '').replace(/[<>]/g, '').replace(/\s+/g, ' ').trim();
       var catInput = $form.querySelector('input[name="cat"]:checked');
       var cat = catInput ? catInput.value : '살림·정리';
       if ($error) { $error.hidden = true; $error.textContent = ''; }
