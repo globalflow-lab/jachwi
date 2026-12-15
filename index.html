@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>자취응급실 — 혼자 살면 별일이 다 생깁니다</title>
+<meta name="description" content="배수구 냄새, 창틀 곰팡이, 새벽 발소리까지. 자취생이 매일 겪는 생활불편 TOP 10을 한눈에 보고, 1초 만에 '나도 겪음'을 누르는 곳. 항목마다 겪은 사람이 정리한 해결법과 해결템 링크가 붙어 있습니다.">
+<link rel="canonical" href="https://dg4708-cmd.github.io/Balhaengjeon/jachwi/">
+<meta name="theme-color" content="#F7F4EE">
+<meta property="og:type" content="website">
+<meta property="og:title" content="자취응급실 — 혼자 살면 별일이 다 생깁니다">
+<meta property="og:description" content="자취생 생활불편 TOP 10. 1초 '나도 겪음' 버튼과 항목별 해결법·해결템 링크.">
+<meta property="og:url" content="https://dg4708-cmd.github.io/Balhaengjeon/jachwi/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23E8552F'/%3E%3Cpath d='M16 7.5v11' stroke='white' stroke-width='3.6' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='24.5' r='2.3' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/style.css?v=20261216a">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"자취응급실",
+  "url":"https://dg4708-cmd.github.io/Balhaengjeon/jachwi/",
+  "applicationCategory":"LifestyleApplication",
+  "operatingSystem":"Web",
+  "inLanguage":"ko",
+  "description":"자취생이 매일 겪는 생활불편 TOP 10을 모아 1초 공감 투표와 항목별 해결법·해결템 안내를 제공하는 무료 도구입니다.",
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},
+  "publisher":{"@type":"Organization","name":"글로벌플로우"}
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#list">불편 목록으로 바로 가기</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html" aria-label="자취응급실 홈">
+      <span class="brand-mark" aria-hidden="true">!</span>
+      <span class="brand-text">
+        <strong>자취응급실</strong>
+        <small>by 글로벌플로우</small>
+      </span>
+    </a>
+    <nav class="head-nav" aria-label="주요 메뉴">
+      <a href="#list">불편 목록</a>
+      <a href="#candidates">공동구매 후보</a>
+      <a class="head-cta" href="#report">제보하기</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>1인가구 생활실험 · 겪어본 사람만 아는 것들</p>
+    <h1>혼자 살면<br><span class="hl">별일이 다 생깁니다.</span></h1>
+    <p class="lede">샤워하다 배수구 냄새에 한숨 쉬고, 아침에 창틀 물기를 닦고, 밤엔 윗집 발소리에 깨고. 자취방에서 진짜 열받는 <strong>10가지</strong>를 모았어요. 하나라도 해당되면 <strong>1초만</strong> 눌러주세요. 같은 사람이 몇 명인지 모이면, 다음엔 진짜 제품으로 만듭니다.</p>
+    <div class="stats" aria-label="현재 공감 현황">
+      <div class="stat">
+        <b id="stat-total">0</b>
+        <span>누적 공감</span>
+      </div>
+      <div class="stat">
+        <b id="stat-mine">0</b>
+        <span>내가 누른 공감</span>
+      </div>
+      <div class="stat">
+        <b id="stat-cand">0</b>
+        <span>공동구매 후보</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="list-sec wrap" id="list">
+    <div class="sec-head">
+      <h2>오늘의 생활불편</h2>
+      <p>말 안 해도 아는 것들. 눌러서 같은 사람 찾기.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="chips" id="cats" role="group" aria-label="카테고리 필터"></div>
+    </div>
+    <div class="list-row">
+      <p class="list-meta" id="list-meta" aria-live="polite"></p>
+      <button class="sort" id="sort" type="button" aria-label="정렬 바꾸기">공감 많은 순 ↓</button>
+    </div>
+
+    <div class="cards" id="cards"></div>
+
+    <div class="empty" id="empty" hidden>
+      <p>이 카테고리엔 아직 불편이 없어요.<br>첫 제보를 남겨보시겠어요?</p>
+      <button type="button" class="empty-btn" id="empty-btn">제보하러 가기</button>
+    </div>
+  </section>
+
+  <section class="cand-sec wrap" id="candidates">
+    <div class="cand-box">
+      <p class="cand-eyebrow">1,000+ 공감</p>
+      <h2>공동구매 · OEM 후보</h2>
+      <p class="cand-desc">같은 불편을 1,000명 넘게 겪었어요. 이 항목부터 실제 제품·공동구매로 검토합니다.</p>
+      <div class="cand-list" id="cand-list"></div>
+    </div>
+  </section>
+
+  <section class="report-sec wrap" id="report">
+    <div class="report-box">
+      <div class="sec-head">
+        <h2>당신의 불편도 올려주세요</h2>
+        <p>한 줄이면 충분해요. 목록 맨 위에 바로 붙습니다.</p>
+      </div>
+      <form id="report-form" novalidate>
+        <label class="field-label" for="report-input">겪고 있는 불편 한 줄</label>
+        <input
+          id="report-input"
+          name="title"
+          class="field"
+          type="text"
+          maxlength="50"
+          autocomplete="off"
+          placeholder="예) 밤마다 윗집 의자 끄는 소리에 깨요"
+          aria-describedby="report-help">
+        <p class="field-help" id="report-help">50자까지. 개인정보(이름·주소·연락처)는 적지 마세요.</p>
+
+        <fieldset class="cat-field">
+          <legend>어느 쪽 불편인가요?</legend>
+          <div class="cat-pills" id="cat-pills"></div>
+        </fieldset>
+
+        <p class="form-error" id="form-error" role="alert" hidden></p>
+        <button class="submit" type="submit">1초 제보 올리기</button>
+        <p class="form-note">제보는 내 기기(브라우저)에만 저장됩니다. 서버로 보내지 않아요.</p>
+      </form>
+    </div>
+  </section>
+
+  <p class="disclaimer wrap">
+    공감 수는 MVP 초기 반응을 반영한 기준값에 이 기기에서 누른 공감이 더해진 숫자입니다. 해결템 링크는 네이버 쇼핑 검색으로 연결되며, 특정 판매처와의 제휴·광고 링크가 아닙니다.
+  </p>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="foot-brand">자취응급실</p>
+      <p class="foot-meta">운영 글로벌플로우 (GlobalFlow) · 문의 <a href="https://kmong.com/@%EA%B8%80%EB%A1%9C%EB%B2%8C%ED%94%8C%EB%A1%9C%EC%9A%B0" target="_blank" rel="noopener">크몽 @글로벌플로우</a></p>
+    </div>
+    <nav class="foot-nav" aria-label="바닥 메뉴">
+      <a href="#list">불편 목록</a>
+      <a href="#report">제보</a>
+      <a href="privacy.html">개인정보 처리방침</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/app.js?v=20261216a"></script>
+</body>
+</html>
